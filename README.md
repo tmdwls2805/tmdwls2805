@@ -34,10 +34,10 @@
 | 2024.12 ~ 현재 | **㈜실버스랩** 개발연구팀 선임연구원 | 개발 리드. 백엔드, 앱과 웹, AWS 인프라, 결제, AI 기능 |
 | 2023.01 ~ 2024.07 | **NGL Transportation** 개발팀 연구원 | 미국 물류 운송 관리 시스템 백엔드와 DB 설계 |
 
-### 🧩 만든 서비스
+### 🧩 업무 경험
 
 #### 에버영 · 시니어 커뮤니티 앱
-`2025.09 ~ 운영 중` · 개발 리드, 백엔드와 인프라 전담
+`2025.09 ~ 운영 중` · **㈜실버스랩** · 개발 리드, 백엔드와 인프라 전담
 
 시니어를 위한 커뮤니티 앱. 채팅, 커뮤니티, AI 이미지와 영상 생성, 운세와 궁합
 
@@ -50,7 +50,7 @@
 Links: [웹사이트](https://helloeveryoung.com/) · [Google Play](https://play.google.com/store/apps/details?id=com.silverslab.everyoung&hl=ko) · [App Store](https://apps.apple.com/kr/app/%EC%97%90%EB%B2%84%EC%98%81-%EC%83%88%EB%A1%9C%EC%9A%B4-%EC%B9%9C%EA%B5%AC%EC%9D%98-%EC%8B%9C%EC%9E%91/id6752362865)
 
 #### 딸내미 · AI 시니어 케어 앱
-`2024.12 ~ 2025.09` · 개발 리드
+`2024.12 ~ 2025.09` · **㈜실버스랩** · 개발 리드
 
 시니어와 자녀를 잇는 케어 앱. 식단과 약초 RAG 챗봇, AI 영상, 일기, 복약 캘린더
 
@@ -62,7 +62,7 @@ Links: [웹사이트](https://helloeveryoung.com/) · [Google Play](https://play
 Links: [웹사이트](https://dalemy.kr/) · [Google Play](https://play.google.com/store/apps/details?id=com.silverslab.ddallaemi&hl=ko)
 
 #### TMS와 YMS · 미국 First Mile 물류 시스템
-`2023.01 ~ 2024.07` · 백엔드와 DB, 프로젝트 초기 멤버
+`2023.01 ~ 2024.07` · **NGL Transportation** · 백엔드와 DB, 프로젝트 초기 멤버
 
 배차, 예약, 야드 관리를 묶은 운송 관리 시스템
 
@@ -73,6 +73,27 @@ Links: [웹사이트](https://dalemy.kr/) · [Google Play](https://play.google.c
 - 2024.01 미국 LA 본사와 Savannah, Phoenix 지사 출장, 현장 요구사항 협의와 TMS 시연
 
 Links: [TMS](https://tms.ngltrans.net/) · [YMS](https://yms.ngltrans.net/) · [NGL GO Google Play](https://play.google.com/store/apps/details?id=net.ngltrans.go&hl=ko) · [NGL GO App Store](https://apps.apple.com/kr/app/ngl-go/id6736602948)
+
+#### 개인민감정보 추출 기술 · 딥러닝 NER 기반 비식별화
+`2020.12.01 ~ 2021.12.31` · **한양대학교 일반대학원** · 지란지교(주) 기업과제 · 대학원생 3명 중 데이터 전처리, NER 모델 학습과 튜닝
+
+이름, 주소, 연락처 같은 개인정보를 문서에서 찾아 마스킹하고 원래 서식으로 되돌리는 비식별화 기술
+
+- Bi-LSTM-CRF를 KoBERT-CRF로 교체, 탐지 F1 **0.96**
+- 문자 단위 분석과 형태소 태깅을 함께 써 신조어, 오타, 사전에 없는 단어에도 탐지 유지
+- Word, Excel, PPT, PDF, HWP 텍스트 추출과 서식 복원, 스캔 문서는 Tesseract OCR 뒤 NER
+- 문서 입력부터 탐지, 마스킹, 가명화, 원본 형식 복원까지 이어지는 파이프라인
+- 데이터 3법 기반 재식별 위험 평가와 가명화 기법 추천 설계
+
+#### 민감정보 추출 딥러닝 모델 · NER 기반
+`2020.01.01 ~ 2020.09.15` · **한양대학교 일반대학원** · 롯데정보통신(주) 기업과제 · 대학원생 5명 중 데이터 파싱, 반자동 태깅 도구 개발, 모델 구축
+
+경력증명서, 보안서약서 같은 문서에서 주소, 소속, 학력, 직위, 회사명을 찾아내는 한국어 NER 모델
+
+- 14종 문서에서 **32,124문장** 학습 데이터셋 구축
+- GUI 반자동 태깅 도구로 라벨링 속도 **4배**
+- 한국어 NER 모델 10종 구현과 비교, KoELECTRA-CRF F1 **0.91**, 목표 0.88 초과
+- 전화번호, 이메일 같은 고정 패턴은 정규표현식 하이브리드 마스킹으로 오탐 감소
 
 ### 🔭 연구 프로젝트
 
@@ -133,10 +154,10 @@ Links: [GitHub](https://github.com/majung-lab/majung-Monorepo) · [시연 영상
 | 2024.12 ~ Present | **Silverslab** Senior Researcher, R&D Team | Dev lead. Backend, app and web, AWS infrastructure, payments, AI features |
 | 2023.01 ~ 2024.07 | **NGL Transportation** Researcher, Dev Team | Backend and database design for a US logistics TMS |
 
-### 🧩 Products
+### 🧩 Work Projects
 
 #### Everyoung · Community App for Seniors
-`2025.09 ~ Live` · Dev lead, sole backend and infra owner
+`2025.09 ~ Live` · **Silverslab** · Dev lead, sole backend and infra owner
 
 Chat, community, AI image and video generation, fortune and compatibility
 
@@ -149,7 +170,7 @@ Chat, community, AI image and video generation, fortune and compatibility
 Links: [Website](https://helloeveryoung.com/) · [Google Play](https://play.google.com/store/apps/details?id=com.silverslab.everyoung&hl=ko) · [App Store](https://apps.apple.com/kr/app/%EC%97%90%EB%B2%84%EC%98%81-%EC%83%88%EB%A1%9C%EC%9A%B4-%EC%B9%9C%EA%B5%AC%EC%9D%98-%EC%8B%9C%EC%9E%91/id6752362865)
 
 #### Dalemy · AI Care App for Seniors
-`2024.12 ~ 2025.09` · Dev lead
+`2024.12 ~ 2025.09` · **Silverslab** · Dev lead
 
 Connects seniors and their children. Diet and herb RAG chatbot, AI video, diary, medication calendar
 
@@ -161,7 +182,7 @@ Connects seniors and their children. Diet and herb RAG chatbot, AI video, diary,
 Links: [Website](https://dalemy.kr/) · [Google Play](https://play.google.com/store/apps/details?id=com.silverslab.ddallaemi&hl=ko)
 
 #### TMS & YMS · US First Mile Logistics
-`2023.01 ~ 2024.07` · Backend and DB, founding team member
+`2023.01 ~ 2024.07` · **NGL Transportation** · Backend and DB, founding team member
 
 Transportation management system covering dispatch, booking, and yard management
 
@@ -172,6 +193,27 @@ Transportation management system covering dispatch, booking, and yard management
 - On-site trip to the LA headquarters and the Savannah and Phoenix branches in 2024.01
 
 Links: [TMS](https://tms.ngltrans.net/) · [YMS](https://yms.ngltrans.net/) · [NGL GO Google Play](https://play.google.com/store/apps/details?id=net.ngltrans.go&hl=ko) · [NGL GO App Store](https://apps.apple.com/kr/app/ngl-go/id6736602948)
+
+#### Personal Information Extraction · Deep Learning NER De-identification
+`2020.12.01 ~ 2021.12.31` · **Hanyang University Graduate School** · Industry project with Jiransoft · Data preprocessing, NER model training and tuning in a team of 3
+
+De-identification technology that finds personal information such as names, addresses, and phone numbers in documents, masks it, and restores the original format
+
+- Replaced Bi-LSTM-CRF with KoBERT-CRF, detection F1 **0.96**
+- Combined character-level analysis and morphological tagging to handle slang, typos, and out-of-vocabulary words
+- Text extraction and format restoration for Word, Excel, PPT, PDF, and HWP, with Tesseract OCR for scanned documents
+- Pipeline from document input to detection, masking, pseudonymization, and format restoration
+- Designed re-identification risk assessment and pseudonymization recommendations based on Korea's data privacy laws
+
+#### Sensitive Information Extraction Model · NER-based
+`2020.01.01 ~ 2020.09.15` · **Hanyang University Graduate School** · Industry project with Lotte Data Communication · Data parsing, semi-automatic tagging tool, model building in a team of 5
+
+Korean NER model that finds addresses, affiliations, education, positions, and company names in documents such as employment certificates
+
+- Built a training set of **32,124 sentences** from 14 document types
+- GUI semi-automatic tagging tool, **4x** labeling speed
+- Implemented and compared 10 Korean NER models, KoELECTRA-CRF F1 **0.91**, beating the 0.88 target
+- Hybrid masking with regular expressions for fixed patterns such as phone numbers and emails
 
 ### 🔭 Research Projects
 
