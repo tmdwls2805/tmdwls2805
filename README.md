@@ -253,25 +253,39 @@ Links: [GitHub](https://github.com/majung-lab/majung-Monorepo) · [Demo](https:/
 
 ## 이렇게 일합니다
 
+- **익숙한 방식에도 왜를 묻습니다.** 늘 해 오던 방식이라도 그대로 두지 않고, 더 나은 구조가 있는지 따져 보고 바꿉니다.
 - **먼저 움직입니다.** 시키는 일을 기다리기보다 지금 필요한 일을 먼저 찾습니다. 기획이 비어 있으면 기획을 맡고, 운영이 막히면 도구를 만들어 풀어 왔습니다.
 - **임의로 하지 않고 묻습니다.** 정해지지 않은 것은 혼자 판단하지 않고, 질문으로 기준을 맞춘 뒤 움직입니다.
 - **팀에 도움이 되는 일을 먼저 합니다.** 반복되는 일을 자동화하고 비효율적인 과정을 고칩니다. 팀원들이 단순한 일에 쓰는 시간을 줄이는 업무 도구를 꾸준히 만들어 왔습니다.
 - **함께 만듭니다.** 큰 성과는 혼자가 아니라 함께 만든다고 생각합니다. 기획, 디자인, 운영, 앱 개발까지 여러 직무의 팀원과 적극적으로 이야기하며 협업합니다.
+- **AI 도구와 새 기술을 적극적으로 씁니다.** Claude, ChatGPT, Copilot 같은 AI 도구와 새로 나온 기술을 일에 바로 들여와, 반복 작업은 줄이고 더 중요한 고민에 시간을 씁니다.
 - **배운 것을 나눕니다.** 더 나은 해결법을 찾으면 팀이 함께 쓸 수 있게 문서와 도구로 남깁니다.
 
 좋은 동료들과 함께 성장하며 일하고 싶습니다. 함께 이야기 나누고 싶으시면 편하게 연락 주세요.
 
 ## How I Work
 
+- **I question the familiar.** Even for the way things have always been done, I ask why and change it when there is a better structure.
 - **I move first.** Instead of waiting for tasks, I look for what is needed now. When planning was missing, I took it on, and when operations got stuck, I built tools to unblock them.
 - **I ask instead of guessing.** When something is undecided, I align on the criteria through questions before acting.
 - **I put the team first.** I automate repetitive work and fix inefficient processes, and I keep building internal tools that save teammates time on routine tasks.
 - **I build together.** Great results come from teams, not individuals. I actively communicate and collaborate with planners, designers, operators, and app developers.
+- **I actively use AI tools and new technology.** I bring AI tools like Claude, ChatGPT, and Copilot and new technologies into my work right away, cutting repetitive work and spending the time on problems that matter.
 - **I share what I learn.** When I find a better solution, I leave it as docs and tools the whole team can use.
 
 I'd love to grow alongside great teammates. Feel free to reach out anytime.
 
 <div align="center">
+
+### 감사합니다
+
+맡은 일의 경계를 넘어, 더 나은 해결법을 찾고 팀에 나누는 동료가 되겠습니다.
+
+**Thank you**
+
+Beyond the boundaries of my role, I'll be a teammate who finds better solutions and shares them with the team.
+
+<br>
 
 **qkrtmdwls280@gmail.com** · **010-4070-2805**
 
