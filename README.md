@@ -337,18 +337,6 @@ Industry and government research projects at Hanyang University graduate school
 
 ---
 
-## 📈 Stat
-
-![](./profile-3d-contrib/profile-green-animate.svg)
-
-## 🐑 Animal Farm
-
-<div align="center">
-  <img src="https://render.gitanimals.org/farms/tmdwls2805" width="1000" height="500" />
-</div>
-
----
-
 ## 🧭 이렇게 일합니다
 
 - **익숙한 방식에도 왜를 묻습니다.** 늘 해 오던 방식이라도 그대로 두지 않고, 더 나은 구조가 있는지 따져 보고 바꿉니다.
@@ -389,4 +377,16 @@ Beyond the boundaries of my role, I'll be a teammate who finds better solutions 
 
 **qkrtmdwls280@gmail.com** · **010-4070-2805**
 
+</div>
+
+---
+
+## 📈 Stat
+
+![](./profile-3d-contrib/profile-green-animate.svg)
+
+## 🐑 Animal Farm
+
+<div align="center">
+  <img src="https://render.gitanimals.org/farms/tmdwls2805" width="1000" height="500" />
 </div>
