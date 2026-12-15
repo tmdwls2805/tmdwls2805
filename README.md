@@ -1,44 +1,247 @@
-# Contact Me
-qkrtmdwls280@gmail.com
+<div align="center">
 
-<hr>
+# 안녕하세요, 박승진입니다 👋
 
-# Tech Stack
-### Backend
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=Python&logoColor=white"> <img src="https://img.shields.io/badge/django-092E20?style=for-the-badge&logo=django&logoColor=white"> <img src="https://img.shields.io/badge/fastapi-009688?style=for-the-badge&logo=fastapi&logoColor=white"> <img src="https://img.shields.io/badge/flask-3BABC3?style=for-the-badge&logo=flask&logoColor=white"> <img src="https://img.shields.io/badge/spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white"> <img src="https://img.shields.io/badge/springboot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white">
-### Frontend
-<img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white"> <img src="https://img.shields.io/badge/jquery-0769AD?style=for-the-badge&logo=jquery&logoColor=white">
-### Mobile
-<img src="https://img.shields.io/badge/dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"> <img src="https://img.shields.io/badge/flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white">
-### AI
-<img src="https://img.shields.io/badge/pytorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"> <img src="https://img.shields.io/badge/tensorflow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white">
-### Database
-<img src="https://img.shields.io/badge/mysql-4479A1?style=for-the-badge&logo=mysql&logoColor=white"> <img src="https://img.shields.io/badge/postgresql-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"> <img src="https://img.shields.io/badge/sqlite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"> <img src="https://img.shields.io/badge/sqlalchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white"> <img src="https://img.shields.io/badge/mongodb-47A248?style=for-the-badge&logo=mongodb&logoColor=white"> <img src="https://img.shields.io/badge/redis-FF4438?style=for-the-badge&logo=redis&logoColor=white"> <img src="https://img.shields.io/badge/firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white">
-### Cloud/Server
-<img src="https://img.shields.io/badge/aws-FF4438?style=for-the-badge&logo=aws&logoColor=white"> <img src="https://img.shields.io/badge/googlecloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"> <img src="https://img.shields.io/badge/apache-D22128?style=for-the-badge&logo=apache&logoColor=white"> <img src="https://img.shields.io/badge/cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white">  <img src="https://img.shields.io/badge/nginx-009639?style=for-the-badge&logo=nginx&logoColor=white"> 
-### DevOps
-<img src="https://img.shields.io/badge/docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"> <img src="https://img.shields.io/badge/githubactions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"> <img src="https://img.shields.io/badge/jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white">
-### Use AI Tool
-<img src="https://img.shields.io/badge/googlegemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"> <img src="https://img.shields.io/badge/claude-D97757?style=for-the-badge&logo=claude&logoColor=white"> <img src="https://img.shields.io/badge/githubcopilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white"> <img src="https://img.shields.io/badge/chatgpt-000000?style=for-the-badge&logo=chatgpt&logoColor=white"> <img src="https://img.shields.io/badge/replicate-000000?style=for-the-badge&logo=replicate&logoColor=white">
-### Others
-<img src="https://img.shields.io/badge/rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white"> <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white"> <img src="https://img.shields.io/badge/anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white"> <img src="https://img.shields.io/badge/filezilla-BF0000?style=for-the-badge&logo=filezilla&logoColor=white"> <img src="https://img.shields.io/badge/postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"> <img src="https://img.shields.io/badge/insomnia-4000BF?style=for-the-badge&logo=insomnia&logoColor=white"> <img src="https://img.shields.io/badge/discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"> <img src="https://img.shields.io/badge/slack-ED1944?style=for-the-badge&logo=slack&logoColor=white"> <img src="https://img.shields.io/badge/stackoverflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white"> <img src="https://img.shields.io/badge/figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"> <img src="https://img.shields.io/badge/gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
-### Favorite Burger
-<img src="https://img.shields.io/badge/mcdonalds-FBC817?style=for-the-badge&logo=mcdonalds&logoColor=white">
+**AI Service Backend Engineer**
 
-<hr>
+실패까지 설계해, 운영에서 멈추지 않는 서비스를 만듭니다
 
-# Stat
+[🇰🇷 한국어](#-한국어) · [🇺🇸 English](#-english)
 
-  ![](./profile-3d-contrib/profile-green-animate.svg)
+<a href="mailto:qkrtmdwls280@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white"></a>
+<a href="https://asdfghjkladd.tistory.com/"><img src="https://img.shields.io/badge/Blog-000000?style=flat-square&logo=tistory&logoColor=white"></a>
 
-<hr>
+</div>
 
-# Animal Farm
+---
+
+## 🇰🇷 한국어
+
+### 🙋 소개
+
+- AI 이미지와 영상 생성, RAG, 결제가 함께 도는 서비스의 백엔드와 AWS 인프라를 설계하고 운영합니다.
+- 돈을 먼저 받고 결과를 나중에 주는 서비스에서 **실패했을 때 무엇이 남는지**를 먼저 정합니다.
+- 좋아졌다는 말은 **숫자로 다시 재서** 확인합니다.
+- 한양대학교 대학원에서 한국어 NER과 요약 모델을 연구했고, 지금은 그 경험을 LLM 서비스에 씁니다.
+
+### 💼 경력
+
+| 기간 | 회사 | 역할 |
+|---|---|---|
+| 2024.12 ~ 현재 | **㈜실버스랩** 개발연구팀 선임연구원 | 개발 리드. 백엔드, 앱과 웹, AWS 인프라, 결제, AI 기능 |
+| 2023.01 ~ 2024.07 | **NGL Transportation** 개발팀 연구원 | 미국 물류 운송 관리 시스템 백엔드와 DB 설계 |
+
+### 🚀 만든 서비스
+
+#### ♾️ 에버영 · 시니어 커뮤니티 앱
+`2025.09 ~ 운영 중` · 개발 리드, 백엔드와 인프라 전담
+
+시니어를 위한 커뮤니티 앱. 채팅, 커뮤니티, AI 이미지와 영상 생성, 운세와 궁합
+
+- 흩어진 환불 경로 **6곳 → 1곳**, 멱등키와 영수증 검증으로 중복 결제 차단
+- Redis에서 Amazon MQ로 브로커 무중단 전환, 실패 작업은 DLQ로 보관하고 재처리, 처리량 **5배**
+- CS 답변 초안 RAG와 LLM 평가 체계, 정확성 **2.75 → 4.66**, 환각률 **82.2% → 38.2%**
+- 블루그린 무중단 배포, 배포 **30분 → 5분**, 주 1회 → 주 3회
+- WebSocket 채팅과 증분 동기화, 메시지 전달 **5초 → 0.1초**
+
+🔗 [웹사이트](https://helloeveryoung.com/) · [Google Play](https://play.google.com/store/apps/details?id=com.silverslab.everyoung&hl=ko) · [App Store](https://apps.apple.com/kr/app/%EC%97%90%EB%B2%84%EC%98%81-%EC%83%88%EB%A1%9C%EC%9A%B4-%EC%B9%9C%EA%B5%AC%EC%9D%98-%EC%8B%9C%EC%9E%91/id6752362865)
+
+#### 💜 딸내미 · AI 시니어 케어 앱
+`2024.12 ~ 2025.09` · 개발 리드
+
+시니어와 자녀를 잇는 케어 앱. 식단과 약초 RAG 챗봇, AI 영상, 일기, 복약 캘린더
+
+- AI 영상 생성 자동화, 대기 **1~2일 → 2~3분**, 영상 용량 **100MB → 40MB**
+- 약초와 식단 RAG 챗봇, 약초 검색 정확도 **92%**
+- 푸시 대량 발송 개선, 도달률 **70% → 95%**
+- 애플과 구글 구독 결제 웹훅 통합
+
+🔗 [웹사이트](https://dalemy.kr/) · [Google Play](https://play.google.com/store/apps/details?id=com.silverslab.ddallaemi&hl=ko)
+
+#### 🚚 TMS와 YMS · 미국 First Mile 물류 시스템
+`2023.01 ~ 2024.07` · 백엔드와 DB, 프로젝트 초기 멤버
+
+배차, 예약, 야드 관리를 묶은 운송 관리 시스템
+
+- 배차 화면 조회 **9.5초 → 1.3초**, 쿼리 150회 → 15회
+- 리포트 조회 **9.4초 → 0.5초**, 집계 즉시 반영
+- 선사 서류 EDI 자동화로 하루 **4시간** 수기 입력 제거
+- 5개 지사 데이터 격리, 권한 검사 232곳을 데코레이터 한 줄로 통일
+- 2024.01 미국 LA 본사와 Savannah, Phoenix 지사 출장, 현장 요구사항 협의와 TMS 시연
+
+🔗 [TMS](https://tms.ngltrans.net/) · [YMS](https://yms.ngltrans.net/) · [NGL GO Google Play](https://play.google.com/store/apps/details?id=net.ngltrans.go&hl=ko) · [NGL GO App Store](https://apps.apple.com/kr/app/ngl-go/id6736602948)
+
+### 🔬 연구 프로젝트
+
+- **개인민감정보 추출 기술**, 지란지교 기업과제, 2020.12 ~ 2021.11. KoBERT-CRF 탐지 모델 F1 **0.96**, 문서 추출부터 원본 서식 복원까지 비식별화 파이프라인
+- **NER 기반 민감정보 검출 모델**, 롯데정보통신 기업과제, 2020.01 ~ 2020.09. 한국어 NER 모델 10종 비교, KoELECTRA-CRF F1 **0.91**, 반자동 태깅 도구로 라벨링 속도 4배
+
+### 🏃 대외활동
+
+#### 🚗 마중 · 현대자동차그룹 차량용 앱 개발 공모전 2026
+`2026.10 ~ 2026.11` · 팀 ITDA, 4명 · 화면 구성, 차량 내비 연동과 외부 API 연동 및 개발 담당
+
+아이와 유모차를 데리고 온 가족이 어디서 내리고 어디서 다시 만날지, 차량과 가족 휴대폰이 함께 정하는 차량 앱. 정한 장소는 차량 내장 내비로 바로 들어가고, 가족은 앱 설치 없이 QR 링크 하나로 참여
+
+- 모노레포 초기 구성: 차량 앱 Kotlin과 Jetpack Compose, 가족 모바일 웹 React와 TypeScript, 방문 서버 Fastify
+- Pleos NaviHelper 연동: 합의한 장소를 내장 내비 목적지로 넣고, 안내 시작 이벤트로 결과 확정. 내비 위 마중 배너와 큰 화면 배율
+- 가족 모바일 웹 카카오맵 연동, 지도에서 고른 위치로 장소 제안
+- API 명세 작성, 배포용 APK와 문서 정리
+
+🔗 [GitHub](https://github.com/majung-lab/majung-Monorepo) · [시연 영상](https://www.youtube.com/@ITDA.HYUNDAI)
+
+### 🎓 학력
+
+| 기간 | 학교 | 과정 |
+|---|---|---|
+| 2023.03 ~ 2025.02 | 한양대학교 일반대학원 인공지능융합학과 | 박사 수료 |
+| 2020.03 ~ 2022.02 | 한양대학교 일반대학원 컴퓨터공학과, 바이오인공지능융합전공 | 석사 졸업 |
+| 2017.03 ~ 2020.02 | 서울호서전문학교 컴퓨터학과, 학점은행제 | 학사 졸업 |
+
+### 📝 논문과 수상
+
+- 🏆 **KDBC 2021 우수 논문상**, 한국정보과학회 데이터베이스 소사이어티
+- 📄 [KoBART와 TextRank를 활용한 효율적인 다중 전환 요약 시스템](https://repository.hanyang.ac.kr/handle/20.500.11754/167527), 2021.11
+- 📄 [다중 전환 대화를 위한 상황 인지 질의응답 시스템](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10591778), KDBC 2021.07
+
+### 📜 자격증
+
+- 정보처리기사, 한국산업인력공단, 2019.11
+
+---
+
+## 🇺🇸 English
+
+### 🙋 About Me
+
+- I design and operate the backend and AWS infrastructure of services where AI image and video generation, RAG, and payments run together.
+- In services that charge first and deliver later, I decide **what remains when something fails** before writing the happy path.
+- I don't say something got better until I **measure it again**.
+- I researched Korean NER and summarization models at Hanyang University, and now apply that experience to LLM services.
+
+### 💼 Experience
+
+| Period | Company | Role |
+|---|---|---|
+| 2024.12 ~ Present | **Silverslab** Senior Researcher, R&D Team | Dev lead. Backend, app and web, AWS infrastructure, payments, AI features |
+| 2023.01 ~ 2024.07 | **NGL Transportation** Researcher, Dev Team | Backend and database design for a US logistics TMS |
+
+### 🚀 Products
+
+#### ♾️ Everyoung · Community App for Seniors
+`2025.09 ~ Live` · Dev lead, sole backend and infra owner
+
+Chat, community, AI image and video generation, fortune and compatibility
+
+- Consolidated refund paths **6 → 1**, blocked duplicate charges with idempotency keys and receipt verification
+- Zero-downtime broker migration from Redis to Amazon MQ, DLQ for failed jobs, **5x** throughput
+- RAG for CS reply drafts with an LLM evaluation set, accuracy **2.75 → 4.66**, hallucination **82.2% → 38.2%**
+- Blue-green zero-downtime deploys, deploy time **30 min → 5 min**
+- WebSocket chat with incremental sync, message delivery **5 s → 0.1 s**
+
+🔗 [Website](https://helloeveryoung.com/) · [Google Play](https://play.google.com/store/apps/details?id=com.silverslab.everyoung&hl=ko) · [App Store](https://apps.apple.com/kr/app/%EC%97%90%EB%B2%84%EC%98%81-%EC%83%88%EB%A1%9C%EC%9A%B4-%EC%B9%9C%EA%B5%AC%EC%9D%98-%EC%8B%9C%EC%9E%91/id6752362865)
+
+#### 💜 Dalemy · AI Care App for Seniors
+`2024.12 ~ 2025.09` · Dev lead
+
+Connects seniors and their children. Diet and herb RAG chatbot, AI video, diary, medication calendar
+
+- Automated AI video generation, wait time **1-2 days → 2-3 min**, file size **100MB → 40MB**
+- Herb and diet RAG chatbot, herb search accuracy **92%**
+- Bulk push delivery, delivery rate **70% → 95%**
+- Unified Apple and Google subscription webhooks
+
+🔗 [Website](https://dalemy.kr/) · [Google Play](https://play.google.com/store/apps/details?id=com.silverslab.ddallaemi&hl=ko)
+
+#### 🚚 TMS & YMS · US First Mile Logistics
+`2023.01 ~ 2024.07` · Backend and DB, founding team member
+
+Transportation management system covering dispatch, booking, and yard management
+
+- Dispatch screen **9.5 s → 1.3 s**, queries per request 150 → 15
+- Reports **9.4 s → 0.5 s** with real-time aggregation
+- Automated carrier EDI, removing **4 hours** of manual entry per day
+- Data isolation across 5 branches, permission checks in 232 places unified into one decorator
+- On-site trip to the LA headquarters and the Savannah and Phoenix branches in 2024.01
+
+🔗 [TMS](https://tms.ngltrans.net/) · [YMS](https://yms.ngltrans.net/) · [NGL GO Google Play](https://play.google.com/store/apps/details?id=net.ngltrans.go&hl=ko) · [NGL GO App Store](https://apps.apple.com/kr/app/ngl-go/id6736602948)
+
+### 🔬 Research Projects
+
+- **Personal information extraction**, industry project with Jiransoft, 2020.12 ~ 2021.11. KoBERT-CRF detection F1 **0.96**, de-identification pipeline from document extraction to format restoration
+- **NER-based sensitive information detection**, industry project with Lotte Data Communication, 2020.01 ~ 2020.09. Compared 10 Korean NER models, KoELECTRA-CRF F1 **0.91**, semi-automatic tagging tool with 4x labeling speed
+
+### 🏃 Activities
+
+#### 🚗 Majung · Hyundai Motor Group In-Vehicle App Contest 2026
+`2026.10 ~ 2026.11` · Team ITDA, 4 members · UI, in-car navigation and external API integration
+
+An in-car app where the car and family phones decide together where to drop off and where to meet again. The agreed spot goes straight into the built-in navigation, and family members join with a single QR link without installing an app
+
+- Set up the monorepo: Kotlin and Jetpack Compose car app, React and TypeScript family web, Fastify visit server
+- Pleos NaviHelper integration: sends the agreed spot to the built-in navigation and confirms it with the route-started event. Overlay banner on top of navigation and scaling for large panels
+- Kakao Map on the family web, proposing a spot picked on the map
+- Wrote the API spec, packaged the release APK and docs
+
+🔗 [GitHub](https://github.com/majung-lab/majung-Monorepo) · [Demo](https://www.youtube.com/@ITDA.HYUNDAI)
+
+### 🎓 Education
+
+| Period | School | Degree |
+|---|---|---|
+| 2023.03 ~ 2025.02 | Hanyang University, Dept. of Artificial Intelligence | Ph.D. coursework completed |
+| 2020.03 ~ 2022.02 | Hanyang University, Dept. of Computer Science, Bio-AI Convergence | M.S. |
+| 2017.03 ~ 2020.02 | Seoul Hoseo Technical College, Computer Science, Academic Credit Bank | B.S. |
+
+### 📝 Publications & Awards
+
+- 🏆 **KDBC 2021 Best Paper Award**, KIISE Database Society
+- 📄 [An Efficient Multi-Turn Summarization System Using KoBART and TextRank](https://repository.hanyang.ac.kr/handle/20.500.11754/167527), 2021.11
+- 📄 [A Context-Aware Question Answering System for Multi-Turn Dialogue](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10591778), KDBC 2021.07
+
+### 📜 Certification
+
+- Engineer Information Processing, HRD Korea, 2019.11
+
+---
+
+## 🛠 Tech Stack
+
+**Backend**<br>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=Python&logoColor=white"> <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"> <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"> <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white"> <img src="https://img.shields.io/badge/Flask-3BABC3?style=for-the-badge&logo=flask&logoColor=white"> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white">
+
+**AI**<br>
+<img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"> <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white"> <img src="https://img.shields.io/badge/RAG-D97757?style=for-the-badge"> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white">
+
+**Database**<br>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"> <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"> <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"> <img src="https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white"> <img src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white"> <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"> <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white">
+
+**Cloud & Infra**<br>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"> <img src="https://img.shields.io/badge/Amazon_MQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white"> <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white"> <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white"> <img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white"> <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"> <img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white">
+
+**DevOps & Monitoring**<br>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"> <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white"> <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white"> <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white"> <img src="https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white"> <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white">
+
+**App & Web**<br>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"> <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white"> <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white">
+
+**AI Tools**<br>
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"> <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white"> <img src="https://img.shields.io/badge/ChatGPT-000000?style=for-the-badge&logo=openai&logoColor=white"> <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white"> <img src="https://img.shields.io/badge/Replicate-000000?style=for-the-badge&logo=replicate&logoColor=white">
+
+**Others**<br>
+<img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"> <img src="https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white"> <img src="https://img.shields.io/badge/FileZilla-BF0000?style=for-the-badge&logo=filezilla&logoColor=white"> <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"> <img src="https://img.shields.io/badge/Insomnia-4000BF?style=for-the-badge&logo=insomnia&logoColor=white"> <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"> <img src="https://img.shields.io/badge/Slack-ED1944?style=for-the-badge&logo=slack&logoColor=white"> <img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white"> <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"> <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
+
+**Favorite Burger** 🍔<br>
+<img src="https://img.shields.io/badge/McDonald's-FBC817?style=for-the-badge&logo=mcdonalds&logoColor=white">
+
+---
+
+## 📊 Stat
+
+![](./profile-3d-contrib/profile-green-animate.svg)
+
+## 🐾 Animal Farm
 
 <div align="center">
-  <img
-    src="https://render.gitanimals.org/farms/tmdwls2805"
-    width="1000"
-    height="500"
-  />
+  <img src="https://render.gitanimals.org/farms/tmdwls2805" width="1000" height="500" />
 </div>
