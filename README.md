@@ -8,8 +8,11 @@
 
 [🇰🇷 한국어](#-한국어) · [🇺🇸 English](#-english)
 
-<a href="mailto:qkrtmdwls280@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white"></a>
-<a href="https://asdfghjkladd.tistory.com/"><img src="https://img.shields.io/badge/Blog-000000?style=flat-square&logo=tistory&logoColor=white"></a>
+<table>
+  <tr><td>📧 Email</td><td><a href="mailto:qkrtmdwls280@gmail.com">qkrtmdwls280@gmail.com</a></td></tr>
+  <tr><td>🐙 GitHub</td><td><a href="https://github.com/tmdwls2805">github.com/tmdwls2805</a></td></tr>
+  <tr><td>✍️ Blog</td><td><a href="https://asdfghjkladd.tistory.com/">asdfghjkladd.tistory.com</a></td></tr>
+</table>
 
 </div>
 
