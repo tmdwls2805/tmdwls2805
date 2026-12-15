@@ -76,8 +76,12 @@ Links: [TMS](https://tms.ngltrans.net/) · [YMS](https://yms.ngltrans.net/) · [
 
 ### 연구 프로젝트
 
-- **개인민감정보 추출 기술**, 지란지교 기업과제, 2020.12 ~ 2021.11. KoBERT-CRF 탐지 모델 F1 **0.96**, 문서 추출부터 원본 서식 복원까지 비식별화 파이프라인
-- **NER 기반 민감정보 검출 모델**, 롯데정보통신 기업과제, 2020.01 ~ 2020.09. 한국어 NER 모델 10종 비교, KoELECTRA-CRF F1 **0.91**, 반자동 태깅 도구로 라벨링 속도 4배
+한양대학교 대학원에서 참여한 산학과 국가사업 과제
+
+- **골프 스윙 동영상으로부터 skeleton 자동 추출 및 3D 영상 생성 기술 개발**<br>소셜앱스(주), 산업 융합형 웨어러블 스마트 디바이스 전문인력양성사업 · 2021.03.01 ~ 2022.02.28
+- **COVID-19 초기 대응을 위한 인공지능 기반 중증도 분류 및 예측 시스템**<br>고려대학교 안산병원, 인공지능융합센터사업 · 2021.01.01 ~ 2021.12.31
+- **딥러닝 기반 개체명 인식을 활용한 개인민감정보 추출 기술**<br>지란지교(주), SW중심대학사업 · 2020.01.01 ~ 2021.12.31<br>KoBERT-CRF 탐지 모델 F1 **0.96**, 문서 추출부터 원본 서식 복원까지 비식별화 파이프라인
+- **NER 기반 제품명 추출 딥러닝 모델 개발**<br>롯데정보통신(주) · 2020.01.01 ~ 2020.09.15<br>한국어 NER 모델 10종 비교, KoELECTRA-CRF F1 **0.91**, 반자동 태깅 도구로 라벨링 속도 4배
 
 ### 대외활동
 
@@ -171,8 +175,12 @@ Links: [TMS](https://tms.ngltrans.net/) · [YMS](https://yms.ngltrans.net/) · [
 
 ### Research Projects
 
-- **Personal information extraction**, industry project with Jiransoft, 2020.12 ~ 2021.11. KoBERT-CRF detection F1 **0.96**, de-identification pipeline from document extraction to format restoration
-- **NER-based sensitive information detection**, industry project with Lotte Data Communication, 2020.01 ~ 2020.09. Compared 10 Korean NER models, KoELECTRA-CRF F1 **0.91**, semi-automatic tagging tool with 4x labeling speed
+Industry and government research projects at Hanyang University graduate school
+
+- **Automatic skeleton extraction and 3D video generation from golf swing videos**<br>Social Apps Inc., Wearable Smart Device Workforce Training Program · 2021.03.01 ~ 2022.02.28
+- **AI-based severity classification and prediction system for early COVID-19 response**<br>Korea University Ansan Hospital, AI Convergence Center Program · 2021.01.01 ~ 2021.12.31
+- **Personal sensitive information extraction using deep learning NER**<br>Jiransoft, SW-Centered University Program · 2020.01.01 ~ 2021.12.31<br>KoBERT-CRF detection F1 **0.96**, de-identification pipeline from document extraction to format restoration
+- **NER-based product name extraction deep learning model**<br>Lotte Data Communication · 2020.01.01 ~ 2020.09.15<br>Compared 10 Korean NER models, KoELECTRA-CRF F1 **0.91**, semi-automatic tagging tool with 4x labeling speed
 
 ### Activities
 
