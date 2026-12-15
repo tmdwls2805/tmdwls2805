@@ -93,7 +93,7 @@ Links: [TMS](https://tms.ngltrans.net/) · [YMS](https://yms.ngltrans.net/) · [
 
 Links: [GitHub](https://github.com/majung-lab/majung-Monorepo) · [시연 영상](https://www.youtube.com/@ITDA.HYUNDAI)
 
-### 학력
+### 🏫 학력
 
 | 기간 | 학교 | 과정 |
 |---|---|---|
@@ -101,13 +101,13 @@ Links: [GitHub](https://github.com/majung-lab/majung-Monorepo) · [시연 영상
 | 2020.03 ~ 2022.02 | 한양대학교 일반대학원 컴퓨터공학과, 바이오인공지능융합전공 | 석사 졸업 |
 | 2017.03 ~ 2020.02 | 서울호서전문학교 컴퓨터학과, 학점은행제 | 학사 졸업 |
 
-### 논문과 수상
+### 📑 논문과 수상
 
 - **KDBC 2021 우수 논문상**, 한국정보과학회 데이터베이스 소사이어티
 - [KoBART와 TextRank를 활용한 효율적인 다중 전환 요약 시스템](https://repository.hanyang.ac.kr/handle/20.500.11754/167527), 2021.11
 - [다중 전환 대화를 위한 상황 인지 질의응답 시스템](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10591778), KDBC 2021.07
 
-### 자격증
+### 🪪 자격증
 
 - 정보처리기사, 한국산업인력공단, 2019.11
 
@@ -188,7 +188,7 @@ An in-car app where the car and family phones decide together where to drop off 
 
 Links: [GitHub](https://github.com/majung-lab/majung-Monorepo) · [Demo](https://www.youtube.com/@ITDA.HYUNDAI)
 
-### Education
+### 🏫 Education
 
 | Period | School | Degree |
 |---|---|---|
@@ -196,13 +196,13 @@ Links: [GitHub](https://github.com/majung-lab/majung-Monorepo) · [Demo](https:/
 | 2020.03 ~ 2022.02 | Hanyang University, Dept. of Computer Science, Bio-AI Convergence | M.S. |
 | 2017.03 ~ 2020.02 | Seoul Hoseo Technical College, Computer Science, Academic Credit Bank | B.S. |
 
-### Publications & Awards
+### 📑 Publications & Awards
 
 - **KDBC 2021 Best Paper Award**, KIISE Database Society
 - [An Efficient Multi-Turn Summarization System Using KoBART and TextRank](https://repository.hanyang.ac.kr/handle/20.500.11754/167527), 2021.11
 - [A Context-Aware Question Answering System for Multi-Turn Dialogue](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10591778), KDBC 2021.07
 
-### Certification
+### 🪪 Certification
 
 - Engineer Information Processing, HRD Korea, 2019.11
 
