@@ -20,21 +20,21 @@
 
 ## 한국어
 
-### 소개
+### 🪴 소개
 
 - AI 이미지와 영상 생성, RAG, 결제가 함께 도는 서비스의 백엔드와 AWS 인프라를 설계하고 운영합니다.
 - 돈을 먼저 받고 결과를 나중에 주는 서비스에서 **실패했을 때 무엇이 남는지**를 먼저 정합니다.
 - 좋아졌다는 말은 **숫자로 다시 재서** 확인합니다.
 - 한양대학교 대학원에서 한국어 NER과 요약 모델을 연구했고, 지금은 그 경험을 LLM 서비스에 씁니다.
 
-### 경력
+### 🗂️ 경력
 
 | 기간 | 회사 | 역할 |
 |---|---|---|
 | 2024.12 ~ 현재 | **㈜실버스랩** 개발연구팀 선임연구원 | 개발 리드. 백엔드, 앱과 웹, AWS 인프라, 결제, AI 기능 |
 | 2023.01 ~ 2024.07 | **NGL Transportation** 개발팀 연구원 | 미국 물류 운송 관리 시스템 백엔드와 DB 설계 |
 
-### 만든 서비스
+### 🧩 만든 서비스
 
 #### 에버영 · 시니어 커뮤니티 앱
 `2025.09 ~ 운영 중` · 개발 리드, 백엔드와 인프라 전담
@@ -74,16 +74,16 @@ Links: [웹사이트](https://dalemy.kr/) · [Google Play](https://play.google.c
 
 Links: [TMS](https://tms.ngltrans.net/) · [YMS](https://yms.ngltrans.net/) · [NGL GO Google Play](https://play.google.com/store/apps/details?id=net.ngltrans.go&hl=ko) · [NGL GO App Store](https://apps.apple.com/kr/app/ngl-go/id6736602948)
 
-### 연구 프로젝트
+### 🔭 연구 프로젝트
 
 한양대학교 대학원에서 참여한 산학과 국가사업 과제
 
 - **골프 스윙 동영상으로부터 skeleton 자동 추출 및 3D 영상 생성 기술 개발**<br>소셜앱스(주), 산업 융합형 웨어러블 스마트 디바이스 전문인력양성사업 · 2021.03.01 ~ 2022.02.28
 - **COVID-19 초기 대응을 위한 인공지능 기반 중증도 분류 및 예측 시스템**<br>고려대학교 안산병원, 인공지능융합센터사업 · 2021.01.01 ~ 2021.12.31
-- **딥러닝 기반 개체명 인식을 활용한 개인민감정보 추출 기술**<br>지란지교(주), SW중심대학사업 · 2020.12.01 ~ 2021.12.31<br>KoBERT-CRF 탐지 모델 F1 **0.96**, 문서 추출부터 원본 서식 복원까지 비식별화 파이프라인
-- **NER 기반 민감정보 추출 딥러닝 모델 개발**<br>롯데정보통신(주) · 2020.01.01 ~ 2020.09.15<br>한국어 NER 모델 10종 비교, KoELECTRA-CRF F1 **0.91**, 반자동 태깅 도구로 라벨링 속도 4배
+- **딥러닝 기반 개체명 인식을 활용한 개인민감정보 추출 기술**<br>지란지교(주), SW중심대학사업 · 2020.12.01 ~ 2021.12.31
+- **NER 기반 민감정보 추출 딥러닝 모델 개발**<br>롯데정보통신(주) · 2020.01.01 ~ 2020.09.15
 
-### 대외활동
+### 🏁 대외활동
 
 #### 마중 · 현대자동차그룹 차량용 앱 개발 공모전 2026
 `2026.10 ~ 2026.11` · 팀 ITDA, 4명 · 화면 구성, 차량 내비 연동과 외부 API 연동 및 개발 담당
@@ -119,21 +119,21 @@ Links: [GitHub](https://github.com/majung-lab/majung-Monorepo) · [시연 영상
 
 ## English
 
-### About Me
+### 🪴 About Me
 
 - I design and operate the backend and AWS infrastructure of services where AI image and video generation, RAG, and payments run together.
 - In services that charge first and deliver later, I decide **what remains when something fails** before writing the happy path.
 - I don't say something got better until I **measure it again**.
 - I researched Korean NER and summarization models at Hanyang University, and now apply that experience to LLM services.
 
-### Experience
+### 🗂️ Experience
 
 | Period | Company | Role |
 |---|---|---|
 | 2024.12 ~ Present | **Silverslab** Senior Researcher, R&D Team | Dev lead. Backend, app and web, AWS infrastructure, payments, AI features |
 | 2023.01 ~ 2024.07 | **NGL Transportation** Researcher, Dev Team | Backend and database design for a US logistics TMS |
 
-### Products
+### 🧩 Products
 
 #### Everyoung · Community App for Seniors
 `2025.09 ~ Live` · Dev lead, sole backend and infra owner
@@ -173,16 +173,16 @@ Transportation management system covering dispatch, booking, and yard management
 
 Links: [TMS](https://tms.ngltrans.net/) · [YMS](https://yms.ngltrans.net/) · [NGL GO Google Play](https://play.google.com/store/apps/details?id=net.ngltrans.go&hl=ko) · [NGL GO App Store](https://apps.apple.com/kr/app/ngl-go/id6736602948)
 
-### Research Projects
+### 🔭 Research Projects
 
 Industry and government research projects at Hanyang University graduate school
 
 - **Automatic skeleton extraction and 3D video generation from golf swing videos**<br>Social Apps Inc., Wearable Smart Device Workforce Training Program · 2021.03.01 ~ 2022.02.28
 - **AI-based severity classification and prediction system for early COVID-19 response**<br>Korea University Ansan Hospital, AI Convergence Center Program · 2021.01.01 ~ 2021.12.31
-- **Personal sensitive information extraction using deep learning NER**<br>Jiransoft, SW-Centered University Program · 2020.12.01 ~ 2021.12.31<br>KoBERT-CRF detection F1 **0.96**, de-identification pipeline from document extraction to format restoration
-- **NER-based sensitive information extraction deep learning model**<br>Lotte Data Communication · 2020.01.01 ~ 2020.09.15<br>Compared 10 Korean NER models, KoELECTRA-CRF F1 **0.91**, semi-automatic tagging tool with 4x labeling speed
+- **Personal sensitive information extraction using deep learning NER**<br>Jiransoft, SW-Centered University Program · 2020.12.01 ~ 2021.12.31
+- **NER-based sensitive information extraction deep learning model**<br>Lotte Data Communication · 2020.01.01 ~ 2020.09.15
 
-### Activities
+### 🏁 Activities
 
 #### Majung · Hyundai Motor Group In-Vehicle App Contest 2026
 `2026.10 ~ 2026.11` · Team ITDA, 4 members · UI, in-car navigation and external API integration
@@ -216,7 +216,7 @@ Links: [GitHub](https://github.com/majung-lab/majung-Monorepo) · [Demo](https:/
 
 ---
 
-## Tech Stack
+## 🧰 Tech Stack
 
 **Backend**<br>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=Python&logoColor=white"> <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"> <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"> <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white"> <img src="https://img.shields.io/badge/Flask-3BABC3?style=for-the-badge&logo=flask&logoColor=white"> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white">
@@ -247,11 +247,11 @@ Links: [GitHub](https://github.com/majung-lab/majung-Monorepo) · [Demo](https:/
 
 ---
 
-## Stat
+## 📈 Stat
 
 ![](./profile-3d-contrib/profile-green-animate.svg)
 
-## Animal Farm
+## 🐑 Animal Farm
 
 <div align="center">
   <img src="https://render.gitanimals.org/farms/tmdwls2805" width="1000" height="500" />
@@ -259,7 +259,7 @@ Links: [GitHub](https://github.com/majung-lab/majung-Monorepo) · [Demo](https:/
 
 ---
 
-## 이렇게 일합니다
+## 🧭 이렇게 일합니다
 
 - **익숙한 방식에도 왜를 묻습니다.** 늘 해 오던 방식이라도 그대로 두지 않고, 더 나은 구조가 있는지 따져 보고 바꿉니다.
 - **먼저 움직입니다.** 시키는 일을 기다리기보다 지금 필요한 일을 먼저 찾습니다. 기획이 비어 있으면 기획을 맡고, 운영이 막히면 도구를 만들어 풀어 왔습니다.
@@ -271,7 +271,7 @@ Links: [GitHub](https://github.com/majung-lab/majung-Monorepo) · [Demo](https:/
 
 좋은 동료들과 함께 성장하며 일하고 싶습니다. 함께 이야기 나누고 싶으시면 편하게 연락 주세요.
 
-## How I Work
+## 🧭 How I Work
 
 - **I question the familiar.** Even for the way things have always been done, I ask why and change it when there is a better structure.
 - **I move first.** Instead of waiting for tasks, I look for what is needed now. When planning was missing, I took it on, and when operations got stuck, I built tools to unblock them.
