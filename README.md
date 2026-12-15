@@ -248,3 +248,31 @@ Links: [GitHub](https://github.com/majung-lab/majung-Monorepo) · [Demo](https:/
 <div align="center">
   <img src="https://render.gitanimals.org/farms/tmdwls2805" width="1000" height="500" />
 </div>
+
+---
+
+## 이렇게 일합니다
+
+- **먼저 움직입니다.** 시키는 일을 기다리기보다 지금 필요한 일을 먼저 찾습니다. 기획이 비어 있으면 기획을 맡고, 운영이 막히면 도구를 만들어 풀어 왔습니다.
+- **임의로 하지 않고 묻습니다.** 정해지지 않은 것은 혼자 판단하지 않고, 질문으로 기준을 맞춘 뒤 움직입니다.
+- **팀에 도움이 되는 일을 먼저 합니다.** 반복되는 일을 자동화하고 비효율적인 과정을 고칩니다. 팀원들이 단순한 일에 쓰는 시간을 줄이는 업무 도구를 꾸준히 만들어 왔습니다.
+- **함께 만듭니다.** 큰 성과는 혼자가 아니라 함께 만든다고 생각합니다. 기획, 디자인, 운영, 앱 개발까지 여러 직무의 팀원과 적극적으로 이야기하며 협업합니다.
+- **배운 것을 나눕니다.** 더 나은 해결법을 찾으면 팀이 함께 쓸 수 있게 문서와 도구로 남깁니다.
+
+좋은 동료들과 함께 성장하며 일하고 싶습니다. 함께 이야기 나누고 싶으시면 편하게 연락 주세요.
+
+## How I Work
+
+- **I move first.** Instead of waiting for tasks, I look for what is needed now. When planning was missing, I took it on, and when operations got stuck, I built tools to unblock them.
+- **I ask instead of guessing.** When something is undecided, I align on the criteria through questions before acting.
+- **I put the team first.** I automate repetitive work and fix inefficient processes, and I keep building internal tools that save teammates time on routine tasks.
+- **I build together.** Great results come from teams, not individuals. I actively communicate and collaborate with planners, designers, operators, and app developers.
+- **I share what I learn.** When I find a better solution, I leave it as docs and tools the whole team can use.
+
+I'd love to grow alongside great teammates. Feel free to reach out anytime.
+
+<div align="center">
+
+**qkrtmdwls280@gmail.com** · **010-4070-2805**
+
+</div>
