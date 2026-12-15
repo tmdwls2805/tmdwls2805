@@ -89,7 +89,7 @@
 - 모노레포 초기 구성: 차량 앱 Kotlin과 Jetpack Compose, 가족 모바일 웹 React와 TypeScript, 방문 서버 Fastify
 - Pleos NaviHelper 연동: 합의한 장소를 내장 내비 목적지로 넣고, 안내 시작 이벤트로 결과 확정. 내비 위 마중 배너와 큰 화면 배율
 - 가족 모바일 웹 카카오맵 연동, 지도에서 고른 위치로 장소 제안
-- API 명세 작성, 배포용 APK와 문서 정리
+- 배포용 APK와 문서 정리
 
 🔗 [GitHub](https://github.com/majung-lab/majung-Monorepo) · [시연 영상](https://www.youtube.com/@ITDA.HYUNDAI)
 
@@ -184,7 +184,7 @@ An in-car app where the car and family phones decide together where to drop off 
 - Set up the monorepo: Kotlin and Jetpack Compose car app, React and TypeScript family web, Fastify visit server
 - Pleos NaviHelper integration: sends the agreed spot to the built-in navigation and confirms it with the route-started event. Overlay banner on top of navigation and scaling for large panels
 - Kakao Map on the family web, proposing a spot picked on the map
-- Wrote the API spec, packaged the release APK and docs
+- Packaged the release APK and docs
 
 🔗 [GitHub](https://github.com/majung-lab/majung-Monorepo) · [Demo](https://www.youtube.com/@ITDA.HYUNDAI)
 
