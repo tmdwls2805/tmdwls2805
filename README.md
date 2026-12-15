@@ -1,42 +1,42 @@
 <div align="center">
 
-# 안녕하세요, 박승진입니다 👋
+# 안녕하세요, 박승진입니다
 
 **AI Service Backend Engineer**
 
 실패까지 설계해, 운영에서 멈추지 않는 서비스를 만듭니다
 
-[🇰🇷 한국어](#-한국어) · [🇺🇸 English](#-english)
+[한국어](#한국어) · [English](#english)
 
 <table>
-  <tr><td>📧 Email</td><td><a href="mailto:qkrtmdwls280@gmail.com">qkrtmdwls280@gmail.com</a></td></tr>
-  <tr><td>🐙 GitHub</td><td><a href="https://github.com/tmdwls2805">github.com/tmdwls2805</a></td></tr>
-  <tr><td>✍️ Blog</td><td><a href="https://asdfghjkladd.tistory.com/">asdfghjkladd.tistory.com</a></td></tr>
+  <tr><td><img src="https://cdn.simpleicons.org/gmail/EA4335" width="16" height="16" align="absmiddle"> Email</td><td><a href="mailto:qkrtmdwls280@gmail.com">qkrtmdwls280@gmail.com</a></td></tr>
+  <tr><td><img src="https://cdn.simpleicons.org/github/181717" width="16" height="16" align="absmiddle"> GitHub</td><td><a href="https://github.com/tmdwls2805">github.com/tmdwls2805</a></td></tr>
+  <tr><td><img src="https://cdn.simpleicons.org/tistory/000000" width="16" height="16" align="absmiddle"> Blog</td><td><a href="https://asdfghjkladd.tistory.com/">asdfghjkladd.tistory.com</a></td></tr>
 </table>
 
 </div>
 
 ---
 
-## 🇰🇷 한국어
+## 한국어
 
-### 🙋 소개
+### 소개
 
 - AI 이미지와 영상 생성, RAG, 결제가 함께 도는 서비스의 백엔드와 AWS 인프라를 설계하고 운영합니다.
 - 돈을 먼저 받고 결과를 나중에 주는 서비스에서 **실패했을 때 무엇이 남는지**를 먼저 정합니다.
 - 좋아졌다는 말은 **숫자로 다시 재서** 확인합니다.
 - 한양대학교 대학원에서 한국어 NER과 요약 모델을 연구했고, 지금은 그 경험을 LLM 서비스에 씁니다.
 
-### 💼 경력
+### 경력
 
 | 기간 | 회사 | 역할 |
 |---|---|---|
 | 2024.12 ~ 현재 | **㈜실버스랩** 개발연구팀 선임연구원 | 개발 리드. 백엔드, 앱과 웹, AWS 인프라, 결제, AI 기능 |
 | 2023.01 ~ 2024.07 | **NGL Transportation** 개발팀 연구원 | 미국 물류 운송 관리 시스템 백엔드와 DB 설계 |
 
-### 🚀 만든 서비스
+### 만든 서비스
 
-#### ♾️ 에버영 · 시니어 커뮤니티 앱
+#### 에버영 · 시니어 커뮤니티 앱
 `2025.09 ~ 운영 중` · 개발 리드, 백엔드와 인프라 전담
 
 시니어를 위한 커뮤니티 앱. 채팅, 커뮤니티, AI 이미지와 영상 생성, 운세와 궁합
@@ -47,9 +47,9 @@
 - 블루그린 무중단 배포, 배포 **30분 → 5분**, 주 1회 → 주 3회
 - WebSocket 채팅과 증분 동기화, 메시지 전달 **5초 → 0.1초**
 
-🔗 [웹사이트](https://helloeveryoung.com/) · [Google Play](https://play.google.com/store/apps/details?id=com.silverslab.everyoung&hl=ko) · [App Store](https://apps.apple.com/kr/app/%EC%97%90%EB%B2%84%EC%98%81-%EC%83%88%EB%A1%9C%EC%9A%B4-%EC%B9%9C%EA%B5%AC%EC%9D%98-%EC%8B%9C%EC%9E%91/id6752362865)
+Links: [웹사이트](https://helloeveryoung.com/) · [Google Play](https://play.google.com/store/apps/details?id=com.silverslab.everyoung&hl=ko) · [App Store](https://apps.apple.com/kr/app/%EC%97%90%EB%B2%84%EC%98%81-%EC%83%88%EB%A1%9C%EC%9A%B4-%EC%B9%9C%EA%B5%AC%EC%9D%98-%EC%8B%9C%EC%9E%91/id6752362865)
 
-#### 💜 딸내미 · AI 시니어 케어 앱
+#### 딸내미 · AI 시니어 케어 앱
 `2024.12 ~ 2025.09` · 개발 리드
 
 시니어와 자녀를 잇는 케어 앱. 식단과 약초 RAG 챗봇, AI 영상, 일기, 복약 캘린더
@@ -59,9 +59,9 @@
 - 푸시 대량 발송 개선, 도달률 **70% → 95%**
 - 애플과 구글 구독 결제 웹훅 통합
 
-🔗 [웹사이트](https://dalemy.kr/) · [Google Play](https://play.google.com/store/apps/details?id=com.silverslab.ddallaemi&hl=ko)
+Links: [웹사이트](https://dalemy.kr/) · [Google Play](https://play.google.com/store/apps/details?id=com.silverslab.ddallaemi&hl=ko)
 
-#### 🚚 TMS와 YMS · 미국 First Mile 물류 시스템
+#### TMS와 YMS · 미국 First Mile 물류 시스템
 `2023.01 ~ 2024.07` · 백엔드와 DB, 프로젝트 초기 멤버
 
 배차, 예약, 야드 관리를 묶은 운송 관리 시스템
@@ -72,16 +72,16 @@
 - 5개 지사 데이터 격리, 권한 검사 232곳을 데코레이터 한 줄로 통일
 - 2024.01 미국 LA 본사와 Savannah, Phoenix 지사 출장, 현장 요구사항 협의와 TMS 시연
 
-🔗 [TMS](https://tms.ngltrans.net/) · [YMS](https://yms.ngltrans.net/) · [NGL GO Google Play](https://play.google.com/store/apps/details?id=net.ngltrans.go&hl=ko) · [NGL GO App Store](https://apps.apple.com/kr/app/ngl-go/id6736602948)
+Links: [TMS](https://tms.ngltrans.net/) · [YMS](https://yms.ngltrans.net/) · [NGL GO Google Play](https://play.google.com/store/apps/details?id=net.ngltrans.go&hl=ko) · [NGL GO App Store](https://apps.apple.com/kr/app/ngl-go/id6736602948)
 
-### 🔬 연구 프로젝트
+### 연구 프로젝트
 
 - **개인민감정보 추출 기술**, 지란지교 기업과제, 2020.12 ~ 2021.11. KoBERT-CRF 탐지 모델 F1 **0.96**, 문서 추출부터 원본 서식 복원까지 비식별화 파이프라인
 - **NER 기반 민감정보 검출 모델**, 롯데정보통신 기업과제, 2020.01 ~ 2020.09. 한국어 NER 모델 10종 비교, KoELECTRA-CRF F1 **0.91**, 반자동 태깅 도구로 라벨링 속도 4배
 
-### 🏃 대외활동
+### 대외활동
 
-#### 🚗 마중 · 현대자동차그룹 차량용 앱 개발 공모전 2026
+#### 마중 · 현대자동차그룹 차량용 앱 개발 공모전 2026
 `2026.10 ~ 2026.11` · 팀 ITDA, 4명 · 화면 구성, 차량 내비 연동과 외부 API 연동 및 개발 담당
 
 아이와 유모차를 데리고 온 가족이 어디서 내리고 어디서 다시 만날지, 차량과 가족 휴대폰이 함께 정하는 차량 앱. 정한 장소는 차량 내장 내비로 바로 들어가고, 가족은 앱 설치 없이 QR 링크 하나로 참여
@@ -91,9 +91,9 @@
 - 가족 모바일 웹 카카오맵 연동, 지도에서 고른 위치로 장소 제안
 - 배포용 APK와 문서 정리
 
-🔗 [GitHub](https://github.com/majung-lab/majung-Monorepo) · [시연 영상](https://www.youtube.com/@ITDA.HYUNDAI)
+Links: [GitHub](https://github.com/majung-lab/majung-Monorepo) · [시연 영상](https://www.youtube.com/@ITDA.HYUNDAI)
 
-### 🎓 학력
+### 학력
 
 | 기간 | 학교 | 과정 |
 |---|---|---|
@@ -101,37 +101,37 @@
 | 2020.03 ~ 2022.02 | 한양대학교 일반대학원 컴퓨터공학과, 바이오인공지능융합전공 | 석사 졸업 |
 | 2017.03 ~ 2020.02 | 서울호서전문학교 컴퓨터학과, 학점은행제 | 학사 졸업 |
 
-### 📝 논문과 수상
+### 논문과 수상
 
-- 🏆 **KDBC 2021 우수 논문상**, 한국정보과학회 데이터베이스 소사이어티
-- 📄 [KoBART와 TextRank를 활용한 효율적인 다중 전환 요약 시스템](https://repository.hanyang.ac.kr/handle/20.500.11754/167527), 2021.11
-- 📄 [다중 전환 대화를 위한 상황 인지 질의응답 시스템](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10591778), KDBC 2021.07
+- **KDBC 2021 우수 논문상**, 한국정보과학회 데이터베이스 소사이어티
+- [KoBART와 TextRank를 활용한 효율적인 다중 전환 요약 시스템](https://repository.hanyang.ac.kr/handle/20.500.11754/167527), 2021.11
+- [다중 전환 대화를 위한 상황 인지 질의응답 시스템](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10591778), KDBC 2021.07
 
-### 📜 자격증
+### 자격증
 
 - 정보처리기사, 한국산업인력공단, 2019.11
 
 ---
 
-## 🇺🇸 English
+## English
 
-### 🙋 About Me
+### About Me
 
 - I design and operate the backend and AWS infrastructure of services where AI image and video generation, RAG, and payments run together.
 - In services that charge first and deliver later, I decide **what remains when something fails** before writing the happy path.
 - I don't say something got better until I **measure it again**.
 - I researched Korean NER and summarization models at Hanyang University, and now apply that experience to LLM services.
 
-### 💼 Experience
+### Experience
 
 | Period | Company | Role |
 |---|---|---|
 | 2024.12 ~ Present | **Silverslab** Senior Researcher, R&D Team | Dev lead. Backend, app and web, AWS infrastructure, payments, AI features |
 | 2023.01 ~ 2024.07 | **NGL Transportation** Researcher, Dev Team | Backend and database design for a US logistics TMS |
 
-### 🚀 Products
+### Products
 
-#### ♾️ Everyoung · Community App for Seniors
+#### Everyoung · Community App for Seniors
 `2025.09 ~ Live` · Dev lead, sole backend and infra owner
 
 Chat, community, AI image and video generation, fortune and compatibility
@@ -142,9 +142,9 @@ Chat, community, AI image and video generation, fortune and compatibility
 - Blue-green zero-downtime deploys, deploy time **30 min → 5 min**
 - WebSocket chat with incremental sync, message delivery **5 s → 0.1 s**
 
-🔗 [Website](https://helloeveryoung.com/) · [Google Play](https://play.google.com/store/apps/details?id=com.silverslab.everyoung&hl=ko) · [App Store](https://apps.apple.com/kr/app/%EC%97%90%EB%B2%84%EC%98%81-%EC%83%88%EB%A1%9C%EC%9A%B4-%EC%B9%9C%EA%B5%AC%EC%9D%98-%EC%8B%9C%EC%9E%91/id6752362865)
+Links: [Website](https://helloeveryoung.com/) · [Google Play](https://play.google.com/store/apps/details?id=com.silverslab.everyoung&hl=ko) · [App Store](https://apps.apple.com/kr/app/%EC%97%90%EB%B2%84%EC%98%81-%EC%83%88%EB%A1%9C%EC%9A%B4-%EC%B9%9C%EA%B5%AC%EC%9D%98-%EC%8B%9C%EC%9E%91/id6752362865)
 
-#### 💜 Dalemy · AI Care App for Seniors
+#### Dalemy · AI Care App for Seniors
 `2024.12 ~ 2025.09` · Dev lead
 
 Connects seniors and their children. Diet and herb RAG chatbot, AI video, diary, medication calendar
@@ -154,9 +154,9 @@ Connects seniors and their children. Diet and herb RAG chatbot, AI video, diary,
 - Bulk push delivery, delivery rate **70% → 95%**
 - Unified Apple and Google subscription webhooks
 
-🔗 [Website](https://dalemy.kr/) · [Google Play](https://play.google.com/store/apps/details?id=com.silverslab.ddallaemi&hl=ko)
+Links: [Website](https://dalemy.kr/) · [Google Play](https://play.google.com/store/apps/details?id=com.silverslab.ddallaemi&hl=ko)
 
-#### 🚚 TMS & YMS · US First Mile Logistics
+#### TMS & YMS · US First Mile Logistics
 `2023.01 ~ 2024.07` · Backend and DB, founding team member
 
 Transportation management system covering dispatch, booking, and yard management
@@ -167,16 +167,16 @@ Transportation management system covering dispatch, booking, and yard management
 - Data isolation across 5 branches, permission checks in 232 places unified into one decorator
 - On-site trip to the LA headquarters and the Savannah and Phoenix branches in 2024.01
 
-🔗 [TMS](https://tms.ngltrans.net/) · [YMS](https://yms.ngltrans.net/) · [NGL GO Google Play](https://play.google.com/store/apps/details?id=net.ngltrans.go&hl=ko) · [NGL GO App Store](https://apps.apple.com/kr/app/ngl-go/id6736602948)
+Links: [TMS](https://tms.ngltrans.net/) · [YMS](https://yms.ngltrans.net/) · [NGL GO Google Play](https://play.google.com/store/apps/details?id=net.ngltrans.go&hl=ko) · [NGL GO App Store](https://apps.apple.com/kr/app/ngl-go/id6736602948)
 
-### 🔬 Research Projects
+### Research Projects
 
 - **Personal information extraction**, industry project with Jiransoft, 2020.12 ~ 2021.11. KoBERT-CRF detection F1 **0.96**, de-identification pipeline from document extraction to format restoration
 - **NER-based sensitive information detection**, industry project with Lotte Data Communication, 2020.01 ~ 2020.09. Compared 10 Korean NER models, KoELECTRA-CRF F1 **0.91**, semi-automatic tagging tool with 4x labeling speed
 
-### 🏃 Activities
+### Activities
 
-#### 🚗 Majung · Hyundai Motor Group In-Vehicle App Contest 2026
+#### Majung · Hyundai Motor Group In-Vehicle App Contest 2026
 `2026.10 ~ 2026.11` · Team ITDA, 4 members · UI, in-car navigation and external API integration
 
 An in-car app where the car and family phones decide together where to drop off and where to meet again. The agreed spot goes straight into the built-in navigation, and family members join with a single QR link without installing an app
@@ -186,9 +186,9 @@ An in-car app where the car and family phones decide together where to drop off 
 - Kakao Map on the family web, proposing a spot picked on the map
 - Packaged the release APK and docs
 
-🔗 [GitHub](https://github.com/majung-lab/majung-Monorepo) · [Demo](https://www.youtube.com/@ITDA.HYUNDAI)
+Links: [GitHub](https://github.com/majung-lab/majung-Monorepo) · [Demo](https://www.youtube.com/@ITDA.HYUNDAI)
 
-### 🎓 Education
+### Education
 
 | Period | School | Degree |
 |---|---|---|
@@ -196,19 +196,19 @@ An in-car app where the car and family phones decide together where to drop off 
 | 2020.03 ~ 2022.02 | Hanyang University, Dept. of Computer Science, Bio-AI Convergence | M.S. |
 | 2017.03 ~ 2020.02 | Seoul Hoseo Technical College, Computer Science, Academic Credit Bank | B.S. |
 
-### 📝 Publications & Awards
+### Publications & Awards
 
-- 🏆 **KDBC 2021 Best Paper Award**, KIISE Database Society
-- 📄 [An Efficient Multi-Turn Summarization System Using KoBART and TextRank](https://repository.hanyang.ac.kr/handle/20.500.11754/167527), 2021.11
-- 📄 [A Context-Aware Question Answering System for Multi-Turn Dialogue](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10591778), KDBC 2021.07
+- **KDBC 2021 Best Paper Award**, KIISE Database Society
+- [An Efficient Multi-Turn Summarization System Using KoBART and TextRank](https://repository.hanyang.ac.kr/handle/20.500.11754/167527), 2021.11
+- [A Context-Aware Question Answering System for Multi-Turn Dialogue](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10591778), KDBC 2021.07
 
-### 📜 Certification
+### Certification
 
 - Engineer Information Processing, HRD Korea, 2019.11
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 **Backend**<br>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=Python&logoColor=white"> <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"> <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"> <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white"> <img src="https://img.shields.io/badge/Flask-3BABC3?style=for-the-badge&logo=flask&logoColor=white"> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white">
@@ -234,16 +234,16 @@ An in-car app where the car and family phones decide together where to drop off 
 **Others**<br>
 <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"> <img src="https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white"> <img src="https://img.shields.io/badge/FileZilla-BF0000?style=for-the-badge&logo=filezilla&logoColor=white"> <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"> <img src="https://img.shields.io/badge/Insomnia-4000BF?style=for-the-badge&logo=insomnia&logoColor=white"> <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"> <img src="https://img.shields.io/badge/Slack-ED1944?style=for-the-badge&logo=slack&logoColor=white"> <img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white"> <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"> <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
 
-**Favorite Burger** 🍔<br>
+**Favorite Burger**<br>
 <img src="https://img.shields.io/badge/McDonald's-FBC817?style=for-the-badge&logo=mcdonalds&logoColor=white">
 
 ---
 
-## 📊 Stat
+## Stat
 
 ![](./profile-3d-contrib/profile-green-animate.svg)
 
-## 🐾 Animal Farm
+## Animal Farm
 
 <div align="center">
   <img src="https://render.gitanimals.org/farms/tmdwls2805" width="1000" height="500" />
