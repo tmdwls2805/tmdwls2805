@@ -9,7 +9,7 @@
 [한국어](#한국어) · [English](#english)
 
 <table>
-  <tr><td><img src="https://cdn.simpleicons.org/cloudflarepages/F38020" width="16" height="16" align="absmiddle"> Portfolio</td><td><a href="https://tmdwls2805.pages.dev/#personal">tmdwls2805.pages.dev</a></td></tr>
+  <tr><td><img src="https://cdn.simpleicons.org/cloudflarepages/F38020" width="16" height="16" align="absmiddle"> Portfolio</td><td><a href="https://tmdwls2805.pages.dev/">tmdwls2805.pages.dev</a></td></tr>
   <tr><td><img src="https://cdn.simpleicons.org/gmail/EA4335" width="16" height="16" align="absmiddle"> Email</td><td><a href="mailto:qkrtmdwls280@gmail.com">qkrtmdwls280@gmail.com</a></td></tr>
   <tr><td><img src="https://cdn.simpleicons.org/github/181717" width="16" height="16" align="absmiddle"> GitHub</td><td><a href="https://github.com/tmdwls2805">github.com/tmdwls2805</a></td></tr>
   <tr><td><img src="https://cdn.simpleicons.org/tistory/000000" width="16" height="16" align="absmiddle"> Blog</td><td><a href="https://asdfghjkladd.tistory.com/">asdfghjkladd.tistory.com</a></td></tr>
